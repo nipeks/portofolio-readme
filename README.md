@@ -76,25 +76,21 @@ Beberapa proyek yang sudah saya buat selama belajar di kelas 10 dan 11 RPL:
     <th width="25%">Nama Proyek</th>
     <th width="40%">Deskripsi Singkat</th>
     <th width="20%">Teknologi</th>
-    <th width="15%">Aksi</th>
   </tr>
   <tr>
     <td><b>Web Company Profile</b></td>
     <td>Website company profile statis sederhana untuk memenuhi tugas akhir semester 1.</td>
     <td>HTML, CSS, Bootstrap</td>
-    <td><a href="[Link-Repo-Kamu]">Lihat Kode</a></td>
   </tr>
   <tr>
     <td><b>Aplikasi Data Siswa (CRUD)</b></td>
     <td>Aplikasi berbasis web untuk menambah, membaca, mengubah, dan menghapus data siswa.</td>
     <td>PHP, MySQL, HTML</td>
-    <td><a href="[Link-Repo-Kamu]">Lihat Kode</a></td>
   </tr>
   <tr>
     <td><b>Kalkulator Sederhana</b></td>
     <td>Aplikasi kalkulator interaktif di browser.</td>
     <td>JavaScript, CSS</td>
-    <td><a href="[Link-Repo-Kamu]">Lihat Kode</a></td>
   </tr>
 </table>
 
